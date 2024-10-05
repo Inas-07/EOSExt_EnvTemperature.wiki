@@ -1,4 +1,4 @@
-Please note that: GUI text of player temperature is customizable as well, via copy-pasting the [Optional] text datablock in this wiki and change the block content.
+Please note that: GUI text of player temperature is customizable as well, via copy-pasting the [Optional] text datablock in this wiki and thereafter changing the block content.
 
 ```
 {
