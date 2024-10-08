@@ -15,11 +15,16 @@ Please note that: GUI text of player temperature is customizable as well, via co
     "LadderClimbingActionHeatGained": 0.02,
     "Zones": [
       {
-        "DimensionIndex": "Reality",
+        "DimensionIndex": "Reality", // when player being in this zone
         "LayerType": "MainLayer",
-        "LocalIndex": "Zone_0", // when player being in this zone
-        "DecreaseRate": 0.01 // decrease player temperature per second(can take negative values -> increase rate)
-      }
+        "LocalIndex": "Zone_0",
+        
+        "Temperature_Downlimit": 0.3, // When player being in the zone, his/her temperature won't be lower than this value
+        "Temperature_Normal": 0.5,   // If player's current action (stand still, crouch, etc) does not increase/decrease his/her temperature,
+                                     // the temperature value will fluctuate around this value.
+        "Temperature_Uplimit": 0.7, // When player being in the zone, his/her temperature won't be higher than this value
+        "FluctuationIntensity": 0.05 // How intense would the aforementioned fluctuation be.
+      } 
     ],
     "Settings": [
       // NOTE: there should be a temperature setting with "Temperature" == 0.0.
